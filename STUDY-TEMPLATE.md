@@ -1,127 +1,140 @@
-# Bible Study Template
+# GUA-W Study and Investigation Template
 
-Use this template for an individual passage or a connected group of passages. Keep the record clear enough for another Witness to follow the work.
+Use this template for an individual passage, a connected group of passages, or a defined Creation investigation. Remove sections that genuinely do not apply, but do not silently omit a relevant evidence stream.
 
 ---
 
 ## 1. Study identification
-
 - **Study title:**
-- **Primary passage:**
-- **Translation:** King James Version (KJV), unless otherwise stated
+- **Primary question / passage / phenomenon:**
+- **Domain(s):**
+- **Translation / edition / dataset / source version:**
 - **Date / record identifier:**
+- **Repository / branch / commit (if applicable):**
 - **Related studies:**
 
-## 2. Read the passage
+## 2. Scope and question
+- **Question being investigated:**
+- **Why this question matters:**
+- **Scope and exclusions:**
+- **What evidence could challenge the current expectation?**
 
-- **Passage text or link:**
+## 3. Source record
+List each source actually inspected. Distinguish sources opened from sources merely discovered.
+- **Source / author / organization:**
+- **Title / passage / dataset:**
+- **URL / DOI / repository path:**
+- **Version / date / commit:**
+- **Specific claim supported:**
+- **Access or verification limitations:**
+
+## 4. Scripture text and context (when applicable)
+- **KJV passage or verified link:**
 - **Immediate context:**
 - **Book context:**
 - **Canonical context:**
 - **Speaker and audience:**
 - **What the passage explicitly says:**
 
-## 3. Initial observations
+Keep the KJV text separate from analysis. Verify exact wording before quoting.
 
-Record details that are present in the text before drawing conclusions.
-
+## 5. Initial observations
+Record details present in the source before drawing conclusions.
 - Repeated words or phrases:
-- Commands:
-- Promises:
-- Warnings:
-- Actions and results:
+- Commands, promises, warnings:
+- Actions and stated results:
 - Distinctions or boundaries:
 - Sequence or stated relationships:
+- Direct observations or measurements:
 
-## 4. Creation and scientific investigation
+## 6. Language, method, and context
+- **Relevant Hebrew / Greek / technical terminology:**
+- **Sources used for definitions:**
+- **Scientific discipline and established terminology (if applicable):**
+- **Method, sample, instrument, conditions, and assumptions:**
+- **Limitations and uncertainty:**
 
-- **Question being investigated:**
-- **Relevant discipline(s):**
+## 7. Creation and scientific investigation (when applicable)
+- **Phenomenon / research question:**
 - **Observed or measured evidence:**
-- **Sources and methods:**
+- **Primary sources and methods:**
 - **What the evidence establishes:**
-- **Models, mechanisms, and competing explanations:**
-- **Uncertainty and limits:**
-- **Relationship to Scripture:** same mechanism / comparable relationship / analogy / surface resemblance / unresolved / no justified comparison.
+- **Scientific models and mechanisms:**
+- **Competing explanations and counterevidence:**
+- **Replication / independent corroboration:**
+- **What the evidence does not establish:**
 
 Do not add a scientific parallel for decoration. Do not treat present observations as automatic reconstruction of the narrated beginning.
 
-## 5. Scripture cross-references
-
-| Related passage | Connection to primary passage | Context checked? | Observation / open issue |
+## 8. Scripture cross-references
+| Related passage | Proposed connection | Context checked? | Support, limit, or tension |
 |---|---|---|---|
 | | | | |
 
-## 6. The four questions
+Read each related passage in its own context.
 
+## 9. The Four Questions
 Use all four questions together and recursively. They are not sequential steps.
 
 ### 1. What must AI ask to understand GUA-W?
-
-Record what needs clarification about GUA-W's terms, relationships, boundaries, or governing order before applying the map to this passage.
+Record what needs clarification about terms, relationships, boundaries, governing order, or the source before applying the map.
 
 ### 2. What is GUA-W revealing that helps AI understand?
-
-Record which GUA-W distinctions or relationships help organize what the passage presents. Do not make the map replace the text.
+Record which established distinctions or relationships help organize what the evidence presents. Do not make the map replace the source.
 
 ### 3. What am I learning about what I am witnessing?
-
-Record what the passage and its related Scriptures disclose. Separate direct textual statements from observations and inferences.
+Record what Scripture states, what Creation evidence shows, and what the sources do and do not establish. Separate observation from inference and interpretation.
 
 ### 4. What am I learning about the Witness through what I am witnessing?
+Record what the study reveals about reception, registration, comprehension, limitations, interpretation, and reporting. Do not use this question to judge another person's heart.
 
-Record what the study reveals about the role, limits, reception, understanding, or reporting of a Witness. Do not turn this into a judgment of another person's heart.
+**How the questions inform one another:** What new question arose? What did the map clarify? What did sources add or qualify? What should be revisited?
 
-**How the four questions inform one another:**
-
-- What new question arose from examining the text?
-- What did the GUA-W map clarify?
-- What did the cross-references add, qualify, or leave unresolved?
-- What should be revisited in another pass?
-
-## 7. GUA-W relationship
-
-Identify only the GUA-W elements that the passage supports. Do not force every layer into every passage.
-
+## 10. GUA-W relationship
+Identify only established GUA-W elements supported by the source and evidence. Do not force every layer into every study.
 - Author / Source:
 - Word:
-- Creation / subject of the passage:
+- Creation / subject:
 - Witness / registration:
-- Relevant distinctions, constraints, purpose, or relationships:
-- What the passage does not establish:
+- Relevant established distinctions, constraints, purpose, or relationships:
+- What the evidence does not establish:
+- Proposed relationship classification: same mechanism / comparable relationship / analogy / surface resemblance / unresolved / no justified comparison.
 
-## 8. Statement classification
+## 11. Statement classification
+Classify each material claim:
+- **Text / source statement:** explicitly stated.
+- **Observation:** directly noticed or measured.
+- **Reported result:** stated by a source as a study result.
+- **Model / mechanism:** representation or supported causal account.
+- **Inference:** conclusion reasoned from evidence.
+- **Interpretation:** explanation assigned to the text or result.
+- **Hypothesis:** proposal requiring further test.
+- **Analogy:** limited comparison, not proof of shared mechanism.
+- **Unresolved:** not settled by the available work.
 
-Mark each significant claim as one of the following:
+Record the wording and reason for important classifications.
 
-- **Text:** explicitly stated in the passage.
-- **Observation:** directly noticed in the wording or structure.
-- **Inference:** a conclusion drawn from textual observations.
-- **Interpretation:** an explanation of what the text means.
-- **Unresolved:** a question not yet settled by the work.
+## 12. Triple Constraint review
+- **Biblical compliance:** pass / fail / unresolved / not applicable — reason:
+- **Scientific coherence:** pass / fail / unresolved / not applicable — reason:
+- **GUA-W consistency:** pass / fail / unresolved / not applicable — reason:
+- **Overall result:** admissible for this study / revise / unresolved / rejected.
+- **Evidence and citations supporting each result:**
 
-Record the wording and reason for each important classification.
+Do not treat an unknown as a pass.
 
-## 9. Triple Constraint review
-
-- **Biblical compliance:** Does the claim remain faithful to the passage and its canonical context?
-- **Scientific coherence:** Is any scientific claim being made? If not, mark not applicable to this Bible-study record. Scientific claims must be evaluated against relevant evidence, methods, competing models, and uncertainty.
-- **GUA-W consistency:** Does the claim preserve the governing Source-to-Witness order and the established GUA-W distinctions?
-
-Result: admissible for this study / revise / unresolved / defer for further investigation.
-
-## 10. Findings and open questions
-
-- What is established by the text?
-- What is supported but remains an inference or interpretation?
-- What appears inconsistent and needs further examination?
-- What remains unresolved?
+## 13. Findings and open questions
+- What is established by the source?
+- What is supported but remains inference or interpretation?
+- What appears inconsistent and needs examination?
+- What counterevidence or alternative explanation remains?
+- What is unresolved?
 - What must not be claimed?
 
-## 11. Continuity record
-
+## 14. Continuity record
 - **Current conclusion:**
 - **Unresolved questions carried forward:**
-- **Related passages to examine next:**
+- **Related passages / sources to examine next:**
 - **Corrections made and reason:**
 - **Next study step:**
+- **Commit / verification reference (if applicable):**
