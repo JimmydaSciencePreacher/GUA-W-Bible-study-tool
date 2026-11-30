@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This file preserves questions that have emerged during Bible study but have not yet been settled by the biblical text and the work completed so far. An open question is part of an honest study record, not a defect that must be hidden.
+This file preserves questions that have emerged during Bible study but have not yet been settled by the biblical text and the work completed so far. An open question is part of an honest study record, not a defect that must be hidden. Relevant Scripture-and-Creation questions may be investigated within this unified research environment or routed to the appropriate specialist GUA-W repository; do not exclude scientific investigation merely because it is scientific.
 
 ## Governing safeguards
 
@@ -62,7 +62,7 @@ Choose one:
 - Open
 - Partially clarified
 - Awaiting further Scripture study
-- Outside this tool's scope
+- Requires a specialist method or a different GUA-W repository (keep the question tracked here and link the active investigation)
 - Resolved (with the supporting passages and reasoning recorded)
 
 ### Next step
