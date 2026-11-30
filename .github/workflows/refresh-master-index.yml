@@ -1,0 +1,60 @@
+name: Refresh GUA-W AI master index
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - "AI-MASTER-ENTRY-POINT.md"
+      - "README.md"
+      - "START-HERE.md"
+      - "GUA-W-FOUNDATION.md"
+      - "AI-OPERATING-CONTRACT.md"
+      - "RESEARCH-METHOD.md"
+      - "TOOL-AND-REPOSITORY-DIRECTORY.md"
+      - "FOUR-QUESTION-STUDY-METHOD.md"
+      - "TRIPLE-CONSTRAINT-LAW.md"
+      - "QUALITY-AND-VERIFICATION.md"
+      - "STUDY-TEMPLATE.md"
+      - "PROMPT-LIBRARY.md"
+      - "CONTINUITY-AND-HANDOFF.md"
+      - "REPOSITORY-MAP.md"
+      - "automation/**"
+      - ".github/workflows/refresh-master-index.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-gua-w-master-index
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Refresh monitored source status
+        env:
+          GH_READ_TOKEN: ${{ secrets.GH_READ_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 automation/refresh_master_index.py
+
+      - name: Commit updated index when changed
+        run: |
+          if git diff --quiet -- AI-MASTER-ENTRY-POINT.md; then
+            echo "Master index is already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add AI-MASTER-ENTRY-POINT.md
+          git commit -m "Refresh live GUA-W source index"
+          git push
