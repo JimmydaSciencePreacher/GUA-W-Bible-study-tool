@@ -15,7 +15,6 @@
 - [CONTINUITY-AND-HANDOFF.md](CONTINUITY-AND-HANDOFF.md) — session continuity.
 - [SCRIPTURE-CROSS-REFERENCE.md](SCRIPTURE-CROSS-REFERENCE.md) — cross-reference discipline.
 - [UNRESOLVED-QUESTIONS.md](UNRESOLVED-QUESTIONS.md) — open-question register.
-- [STUDIES/](STUDIES/) — numbered Scripture study records.
 - [HANDOFF-0001.md](HANDOFF-0001.md) and [HANDOFF-0002.md](HANDOFF-0002.md) — preserved historical handoffs.
 
 ## Suggested reading order
@@ -28,8 +27,8 @@
 7. TRIPLE-CONSTRAINT-LAW
 8. QUALITY-AND-VERIFICATION
 9. STUDY-TEMPLATE
-10. A relevant STUDIES record
+10. A relevant current research record from its designated GUA-W repository
 11. CONTINUITY-AND-HANDOFF
 
 ## Preservation note
-The numbered studies and historical handoffs are retained as the existing research record. This map adds a training route around them; it does not replace their content or claim that every historical record has been independently re-audited.
+The 78 legacy numbered study files were removed from the active tree at the project lead's direction. Their prior versions remain in Git history. Historical handoffs are retained. This map provides a clean training route and does not claim that every historical record or external repository has been independently re-audited.
