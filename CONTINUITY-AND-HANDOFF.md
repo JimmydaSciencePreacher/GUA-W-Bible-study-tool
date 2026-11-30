@@ -4,18 +4,18 @@
 A handoff is a compact map of what was actually completed, what sources were inspected, what remains unresolved, and what the next investigator should do. It is not a substitute for the underlying source records.
 
 ## 2. Current repository state
-The repository contains foundational GUA-W and research-method documents, numbered Scripture studies under [STUDIES/](STUDIES/), study templates and cross-reference guidance, unresolved-question records, and historical handoffs.
+The repository contains foundational GUA-W and research-method documents, study templates and cross-reference guidance, unresolved-question records, and historical handoffs. The 78 legacy numbered study files have been removed from the active tree at the project lead's direction; prior versions remain in Git history.
 
 The training-hub expansion is being introduced on the **training-repository-foundation** branch. The canonical **main** branch has not been changed by this work unless and until the owner chooses to merge the proposed changes.
 
 ## 3. How to resume
 1. Read the latest handoff or continuity entry.
-2. Open the exact study record named there.
+2. Open the exact source or research record named there in its current repository.
 3. Verify its Scripture passage and source references.
 4. Inspect current GUA-W authority documents relevant to the question.
 5. Check whether another repository contains newer work on the same subject.
 6. Confirm the exact next question or passage; do not infer it from filenames alone.
-7. Continue using the current template and method.
+7. Continue using the current template and method; create new study records only when appropriate and authorized.
 8. Record corrections and new findings in the appropriate authorized repository.
 9. Update this file only when the new record is committed and verified.
 
@@ -25,10 +25,8 @@ Record date and investigator; repository and branch; current commit or source ve
 ## 5. Preserve history
 Do not delete earlier handoffs merely because a newer one exists. Do not silently change a previous conclusion. Do not copy an old next step forward without checking whether it remains current. Do not claim a study was completed based only on a conversation summary. Do not claim a repository update until the commit is confirmed and the file is re-fetched. If a prior record conflicts with a governing source, preserve the record and document the correction with the governing source.
 
-## 6. Existing study index
-The existing numbered study sequence is under [STUDIES/](STUDIES/). The inspected repository tree includes records through **STUDIES/0077-GENESIS-32-1-32.md**. This is an inventory observation, not proof that study 0077 is the most recent work across all GUA-W repositories.
-
-The historical HANDOFF-0002.md contains an older continuation instruction. Before treating it as current, inspect later study records and current status in the related [AI-repository](https://github.com/JimmydaSciencePreacher/AI-repository) and other relevant workspaces. Do not overwrite the historical handoff to make it appear current.
+## 6. Legacy study-record removal
+At the project lead's direction, all 78 numbered files formerly under STUDIES/ were removed from the active tree on the training branch. This is an active-tree cleanup, not destruction of Git history: the prior commits retain the removed content. The historical HANDOFF-0002.md contains an older continuation instruction. Before treating it as current, inspect current study records and status in the related [AI-repository](https://github.com/JimmydaSciencePreacher/AI-repository), the authoritative GUA-W repository, and other relevant workspaces. Do not overwrite the historical handoff to make it appear current.
 
 ## 7. Handoff template
 
