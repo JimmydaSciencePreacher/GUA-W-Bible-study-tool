@@ -33,7 +33,7 @@ It includes:
 - a directory of the GUA-W research repositories;
 - source, evidence, and quality standards;
 - reusable prompts and study templates;
-- numbered Bible-study records, unresolved questions, and historical handoffs.
+- reusable study templates, unresolved questions, and historical handoffs.
 
 This is the front door to the GUA-W research environment, not the authority for every source or tool.
 
@@ -96,13 +96,11 @@ See [FOUR-QUESTION-STUDY-METHOD.md](FOUR-QUESTION-STUDY-METHOD.md).
 
 ## Existing study library and preservation
 
-The numbered study records under [STUDIES/](STUDIES/) and historical handoffs are retained as research history. This training hub adds a guided path around that work; it does not discard prior investigations merely to simplify the repository.
-
-The inspected repository tree contains records through STUDIES/0077-GENESIS-32-1-32.md. This inventory does not prove that this is the latest work across every GUA-W repository. Check the continuity file and related workspaces before deciding what comes next.
+The 78 legacy numbered study files have been removed from the active repository tree at the project lead's direction so this repository can function as a clean training and research start point. This does not erase Git history; earlier committed versions remain part of the repository's history. The separate AI-repository and authoritative GUA-W repository remain distinct research destinations. Check current records in those workspaces before continuing an investigation.
 
 ## First practical exercise
 
-Read [START-HERE.md](START-HERE.md), open the authoritative Completed Architecture, then study [Genesis 1:1–2](STUDIES/0002-GENESIS-1-1-2.md). Use the [Study Template](STUDY-TEMPLATE.md) to identify one explicit textual statement, one observation, one inference, and one unresolved question. Explain why those categories must not be collapsed. Review the result against the [Quality and Verification Standard](QUALITY-AND-VERIFICATION.md).
+Read [START-HERE.md](START-HERE.md), open the authoritative Completed Architecture, then study Genesis 1:1–2 directly from the KJV source repository. Use the [Study Template](STUDY-TEMPLATE.md) to identify one explicit textual statement, one observation, one inference, and one unresolved question. Explain why those categories must not be collapsed. Review the result against the [Quality and Verification Standard](QUALITY-AND-VERIFICATION.md).
 
 A successful first exercise is not one that produces an impressive theory. It is one that demonstrates source fidelity, careful distinctions, transparent reasoning, and a faithful report.
 
