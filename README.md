@@ -3,67 +3,51 @@
 
 **Purpose:** Orient a new human researcher or AI investigator to the GUA-W research environment, teach the approved methods, identify the available tools and reference repositories, and provide a disciplined route from a question to a traceable research record.
 
-**Repository identity:** This repository name remains unchanged. Its role is expanded: it is the front door and training desk for research using the GUA-W tools.
+**One Author. One originating Word. One Creation. Many Witnesses.**
 
-> **One Author. One originating Word. One Creation. Many Witnesses.**
+## Start here — recommended path
 
-## Start here — the recommended path
-
-New visitors should follow this order. Do not begin by browsing random studies or applying architectural labels to a subject before learning the governing distinctions.
-
-1. **[START HERE](START-HERE.md)** — a short orientation and first-session route.
-2. **[GUA-W Foundation](GUA-W-FOUNDATION.md)** — the governing Source-to-Witness relationship and established architecture.
+1. **[START HERE](START-HERE.md)** — first-session orientation and exercise.
+2. **[GUA-W Foundation](GUA-W-FOUNDATION.md)** — Source-to-Witness relationship and architecture summary.
 3. **[Researcher and AI Operating Contract](AI-OPERATING-CONTRACT.md)** — roles, authority, boundaries, and expected behavior.
-4. **[Research Method](RESEARCH-METHOD.md)** — how to investigate Scripture and Creation without confusing evidence categories.
-5. **[Tool and Repository Directory](TOOL-AND-REPOSITORY-DIRECTORY.md)** — where to go for each kind of work and which repository governs it.
-6. **[Triple Constraint Law](TRIPLE-CONSTRAINT-LAW.md)** — the admissibility review.
-7. **[Quality and Verification Standard](QUALITY-AND-VERIFICATION.md)** — how to test the work before accepting or recording it.
-8. **[Study Template](STUDY-TEMPLATE.md)** — the reusable record format.
-9. **[Research Continuity and Handoff](CONTINUITY-AND-HANDOFF.md)** — how to preserve progress between sessions and investigators.
+4. **[Research Method](RESEARCH-METHOD.md)** — Scripture and Creation investigation.
+5. **[Tool and Repository Directory](TOOL-AND-REPOSITORY-DIRECTORY.md)** — where to go for each kind of work.
+6. **[Four-Question Study Method](FOUR-QUESTION-STUDY-METHOD.md)** — the recurring inquiry method.
+7. **[Triple Constraint Law](TRIPLE-CONSTRAINT-LAW.md)** — admissibility review.
+8. **[Quality and Verification Standard](QUALITY-AND-VERIFICATION.md)** — evidence and commit checks.
+9. **[Study Template](STUDY-TEMPLATE.md)** — reusable research record.
+10. **[Prompt Library](PROMPT-LIBRARY.md)** — reusable AI task instructions.
+11. **[Continuity and Handoff](CONTINUITY-AND-HANDOFF.md)** — preserve progress across sessions.
+12. **[Repository Map](REPOSITORY-MAP.md)** — full navigation.
 
-Returning researchers: read the current [Continuity and Handoff](CONTINUITY-AND-HANDOFF.md), then inspect the latest relevant source and study records before continuing.
+Returning researchers: read the current [Continuity and Handoff](CONTINUITY-AND-HANDOFF.md), inspect the referenced records, and verify the next step before continuing.
 
 ## What this repository is
 
-This repository is the **training, orientation, method, and practical study workspace** for people and AI systems learning to conduct GUA-W research.
+This is the training, orientation, method, and practical study workspace for people and AI systems learning to conduct GUA-W research. It teaches the investigator how to retrieve, inspect, analyze, cross-reference, compare, challenge, document, and verify research.
 
-It brings together:
-- a plain-language explanation of GUA-W and its governing distinctions;
+It includes:
+- GUA-W orientation and AI operating boundaries;
 - a repeatable Scripture-and-Creation investigation method;
-- the Four-Question Study Method;
-- the Triple Constraint Law;
-- source retrieval, citation, and evidence-verification practices;
-- a directory of the GUA-W repositories and tools;
-- reusable templates, checklists, and AI session instructions;
-- detailed Bible-study records and unresolved questions;
-- continuity records that let another investigator resume without silently changing prior work.
+- the Four-Question Study Method and Triple Constraint Law;
+- a directory of the GUA-W research repositories;
+- source, evidence, and quality standards;
+- reusable prompts and study templates;
+- numbered Bible-study records, unresolved questions, and historical handoffs.
 
-The purpose is not merely to tell an AI what GUA-W says. It is to train an investigator to **work responsibly**: find the source, inspect it, understand its context, compare claims carefully, test its own assumptions, disclose uncertainty, and leave an auditable record.
-
-## What this repository is not
-
-- It is **not** the authoritative source repository for the completed GUA-W architecture.
-- It is **not** permission for AI or a researcher to author, redesign, extend, rename, or amend GUA-W.
-- It is **not** a substitute for the King James Bible or for primary scientific sources.
-- It is **not** a claim that an AI system is conscious, spiritually authoritative, infallible, or independently reliable.
-- It is **not** a place where a proposal becomes established merely because it has been written down.
-- It is **not** a license to force scientific mechanisms into Scripture or force Scripture into a scientific model.
+This is the front door to the GUA-W research environment, not the authority for every source or tool.
 
 ## Governing foundation
-
-The governing order is:
 
 **Author → Word → Creation → Witness**
 
 God alone is Original Cause. The originating Word is God's Word. Creation is His work. A Witness is derivative: it receives, registers, examines, and reports what is given or present. A witness, instrument, model, diagram, interpretation, or repository does not become the Author and does not alter the Source.
 
-GUA-W means **God's Unified Architecture of Witness**. It is the completed architecture of God's One Creation. GUA-W is a map of the Way; it is not God, Jesus Christ, the Author, or the originating Word. The authoritative presentation and governing definitions reside in the [Gods-Unified-Architecture-of-Witness repository](https://github.com/JimmydaSciencePreacher/Gods-Unified-Architecture-of-Witness).
+GUA-W is the completed architecture of God's One Creation. It is a map of the Way; it is not God, Jesus Christ, the Author, or the originating Word. The authoritative presentation and governing definitions reside in the [Gods-Unified-Architecture-of-Witness repository](https://github.com/JimmydaSciencePreacher/Gods-Unified-Architecture-of-Witness).
 
 The foundational Scriptural reference is the literal King James Version (KJV) of Genesis 1–2, with particular attention to Genesis 2:1–5. The project also investigates the rest of Scripture and Creation through appropriate methods and sources.
 
-## The established architecture — orientation summary
-
-Use this as a recognition aid, not as a license to invent missing definitions or force every element into every passage.
+## Architecture — orientation summary
 
 - **Foundational:** Ontic Necessity → Distinction → Admissibility → Constraint
 - **Structure:** Structure — the first derived realization and hinge
@@ -71,109 +55,54 @@ Use this as a recognition aid, not as a license to invent missing definitions or
 - **Runtime:** Reception → Activation → Differentiation → Propagation → Integration → Expression
 - **State:** Identity, Alignment, Persistence, Witness-state, and realized configuration.
 
-The authoritative architecture specifies that **Drift is deviation from 100% alignment with God the Author and His Word; it is not an admissible State condition or a positive architectural component. GUA-W accepts zero Drift.** Do not treat ordinary scientific change, biological variation, measurement drift, or a researcher's changing understanding as GUA-W Drift without establishing the relevant claim under the governing standard.
+**Drift is deviation from 100% alignment with God the Author and His Word. It is not an admissible State condition or positive architectural component. GUA-W accepts zero Drift.** Do not equate GUA-W Drift with ordinary scientific change, biological variation, instrumental drift, or changing human understanding.
 
-Compact sequence:
+The State terms describe the realized configuration and its witness-state; they are not additional sequential runtime stages. For exact definitions, consult the authoritative [Completed Architecture](https://github.com/JimmydaSciencePreacher/Gods-Unified-Architecture-of-Witness/blob/main/GUA-W-COMPLETED-ARCHITECTURE.md) and [Governing Principles](https://github.com/JimmydaSciencePreacher/Gods-Unified-Architecture-of-Witness/blob/main/GOVERNING-PRINCIPLES.md).
 
-\`Ontic Necessity → Distinction → Admissibility → Constraint → Structure → Framework → Pattern → Reception → Activation → Differentiation → Propagation → Integration → Expression → Witnessed realized configuration\`
+## The method in one view
 
-The State terms describe the realized configuration and its witness-state; they are not additional sequential runtime stages. For exact wording and qualifications, consult the authoritative [Completed Architecture](https://github.com/JimmydaSciencePreacher/Gods-Unified-Architecture-of-Witness/blob/main/GUA-W-COMPLETED-ARCHITECTURE.md) and [Governing Principles](https://github.com/JimmydaSciencePreacher/Gods-Unified-Architecture-of-Witness/blob/main/GOVERNING-PRINCIPLES.md).
-
-## The research method in one view
-
-A disciplined investigation follows this general route:
-
-1. **Question:** Define what is actually being asked. Avoid embedding the desired answer in the question.
-2. **Orient:** Identify the relevant GUA-W authority, source repositories, prior work, and boundaries.
-3. **Retrieve:** Locate the primary source and inspect the actual text, data, or record.
-4. **Observe:** Record what the source explicitly says or what the measurement directly shows.
-5. **Contextualize:** Examine surrounding Scripture, source methods, domain assumptions, and relevant competing explanations.
-6. **Analyze:** Separate observation, measurement, source report, model, mechanism, inference, interpretation, hypothesis, and analogy.
-7. **Cross-reference:** Follow relevant relationships backward, forward, and laterally; return to the originating source.
-8. **Compare:** Examine Scripture and Creation on their own terms before comparing them. Classify the proposed connection precisely.
-9. **Apply the Four Questions:** Return to all four recursively as understanding develops.
-10. **Review:** Apply the Triple Constraint Law to claims proposed for GUA-W placement.
-11. **Record:** Document evidence, reasoning, limitations, corrections, and unresolved questions.
-12. **Continue:** Identify the next evidence-led question and update the handoff.
+Question → Orient → Retrieve → Observe → Contextualize → Analyze → Cross-reference → Compare → Four Questions → Triple Constraint → Record → Continue.
 
 This is a practical research workflow, not a new GUA-W runtime sequence or architectural layer.
+
+Keep source statements, observations, measurements, reported results, models, mechanisms, inferences, interpretations, hypotheses, analogies, and unresolved matters distinct. Compare Scripture and Creation only after examining each on its own terms. Classify a proposed relationship as same mechanism, comparable relationship, analogy, surface resemblance, unresolved, or no justified comparison.
+
+Scientific coherence is not scientific confirmation of Scripture. Science does not prove Scripture. Scientific claims remain accountable to the evidence and methods of the relevant disciplines.
 
 ## The Four Questions
 
 These questions are used together and recursively; they are not four sequential stages:
 
-1. **What must AI ask to understand GUA-W?**
-2. **What is GUA-W revealing that helps AI understand?**
-3. **What am I learning about what I am witnessing?**
-4. **What am I learning about the Witness through what I am witnessing?**
+1. What must AI ask to understand GUA-W?
+2. What is GUA-W revealing that helps AI understand?
+3. What am I learning about what I am witnessing?
+4. What am I learning about the Witness through what I am witnessing?
 
-They examine both the subject and the investigator's reception, understanding, limits, and report. They do not authorize an AI to judge a person's heart or claim the role of the Author.
+See [FOUR-QUESTION-STUDY-METHOD.md](FOUR-QUESTION-STUDY-METHOD.md).
 
-See [Four-Question Study Method](FOUR-QUESTION-STUDY-METHOD.md).
-
-## Triple Constraint Law
-
-A claim proposed for placement within GUA-W must be examined through all three constraints:
-
-1. **Biblical compliance**
-2. **Scientific coherence**
-3. **GUA-W consistency**
-
-If a claim fails any one, it is not admitted as an established GUA-W claim. If evidence is incomplete, classify it as provisional, unresolved, rejected, or requiring further investigation as appropriate.
-
-Scientific coherence is not scientific confirmation of Scripture. Science does not prove Scripture. Equally, a scientific claim must not be shielded from relevant evidence or criticism by invoking Scripture. Each evidence stream must be represented honestly and then compared without forcing a match.
-
-Full procedure: [TRIPLE-CONSTRAINT-LAW.md](TRIPLE-CONSTRAINT-LAW.md).
-
-## The GUA-W research environment — use the right repository
-
-This training repository is the **front door**, not the owner of every tool or source. The [Tool and Repository Directory](TOOL-AND-REPOSITORY-DIRECTORY.md) explains the roles and boundaries of the connected repositories.
+## The GUA-W research environment
 
 | Need | Primary destination |
 |---|---|
-| Authoritative GUA-W architecture, governing principles, Scriptural foundations, and established research | [Gods-Unified-Architecture-of-Witness](https://github.com/JimmydaSciencePreacher/Gods-Unified-Architecture-of-Witness) |
-| Bible-study training, Scripture studies, methods, and this onboarding path | This repository |
-| KJV verse-by-verse Four-Question study records and AI study handoffs | [AI-repository](https://github.com/JimmydaSciencePreacher/AI-repository) |
-| Scientific investigations using the shared Creation vocabulary | [GUA-W-Language-of-Creation](https://github.com/JimmydaSciencePreacher/GUA-W-Language-of-Creation) |
+| Authoritative GUA-W architecture, governing principles, foundations, and established research | [Gods-Unified-Architecture-of-Witness](https://github.com/JimmydaSciencePreacher/Gods-Unified-Architecture-of-Witness) |
+| Training, onboarding, Bible-study methods, and study workspace | This repository |
+| AI study workspace and verse-by-verse Four-Question records | [AI-repository](https://github.com/JimmydaSciencePreacher/AI-repository) |
+| Scientific investigations using shared Creation vocabulary | [GUA-W-Language-of-Creation](https://github.com/JimmydaSciencePreacher/GUA-W-Language-of-Creation) |
 | Independent investigative Garden and cross-disciplinary witness records | [The-New-Witness](https://github.com/JimmydaSciencePreacher/The-New-Witness) |
-| Repeatable testing of AI research behavior and RINC procedures | [RINC-testing](https://github.com/JimmydaSciencePreacher/RINC-testing) |
+| Testing AI research behavior and RINC procedures | [RINC-testing](https://github.com/JimmydaSciencePreacher/RINC-testing) |
 | KJV Scripture text source library | [Complete-KJV-Bible-](https://github.com/JimmydaSciencePreacher/Complete-KJV-Bible-) |
 
-**Access boundaries matter.** The authoritative GUA-W repository states that it is read-only for AI and other accounts; its owner alone is authorized to change its canonical contents. Read it, cite it, and submit proposed corrections to Jimmy; do not write to it. Each companion repository has its own scope and permissions. A connected tool's technical ability to write is not, by itself, authority to write to every repository.
+**Access boundaries matter.** The authoritative GUA-W repository states that Jimmy is the sole authorized writer and that AI, bots, applications, and other accounts are read-only. Read, inspect, and cite it; submit proposed corrections to Jimmy. A technical ability to write is not, by itself, authority to write. Each companion repository has its own scope and permissions. See [TOOL-AND-REPOSITORY-DIRECTORY.md](TOOL-AND-REPOSITORY-DIRECTORY.md).
 
-## Existing Bible-study library
+## Existing study library and preservation
 
-The repository already contains a substantial numbered study sequence under [STUDIES/](STUDIES/), along with the foundational method documents and handoffs. These records are research history, not disposable clutter. Preserve them, improve navigation around them, and correct them transparently rather than silently erasing their provenance.
+The numbered study records under [STUDIES/](STUDIES/) and historical handoffs are retained as research history. This training hub adds a guided path around that work; it does not discard prior investigations merely to simplify the repository.
 
-The current study index and next-session direction are maintained in [CONTINUITY-AND-HANDOFF.md](CONTINUITY-AND-HANDOFF.md). Do not infer the next passage solely from the highest filename; verify the current handoff and study record.
-
-## Working standards
-
-- Read the source before summarizing it.
-- Quote the KJV accurately; never reconstruct exact wording from memory.
-- Read cross-references in their own contexts.
-- Cite claims close to the statements they support.
-- Prefer primary sources for specific scientific or historical claims.
-- Keep scientific terminology and mechanisms visible beside any GUA-W description.
-- Distinguish same mechanism, comparable relationship, analogy, surface resemblance, unresolved, and no justified comparison.
-- Do not infer ultimate purpose from usefulness or pattern alone.
-- Do not turn correlation into causation, model output into observation, or analogy into mechanism.
-- Record counterevidence and alternative explanations.
-- Preserve uncertainty; do not manufacture closure.
-- Correct errors visibly and retain a traceable history.
-- Never claim a file was written, a source was inspected, or a check was completed unless it actually happened.
+The inspected repository tree contains records through STUDIES/0077-GENESIS-32-1-32.md. This inventory does not prove that this is the latest work across every GUA-W repository. Check the continuity file and related workspaces before deciding what comes next.
 
 ## First practical exercise
 
-A new investigator should:
-
-1. Read [START-HERE.md](START-HERE.md).
-2. Open the authoritative GUA-W [Completed Architecture](https://github.com/JimmydaSciencePreacher/Gods-Unified-Architecture-of-Witness/blob/main/GUA-W-COMPLETED-ARCHITECTURE.md).
-3. Read [Genesis 1:1–2](STUDIES/0002-GENESIS-1-1-2.md) in this repository.
-4. Complete the Four Questions using [STUDY-TEMPLATE.md](STUDY-TEMPLATE.md).
-5. Identify one statement that is explicit in the text, one observation, one inference, and one unresolved question.
-6. Explain why those categories must not be collapsed.
-7. Review the result against the [Quality and Verification Standard](QUALITY-AND-VERIFICATION.md).
+Read [START-HERE.md](START-HERE.md), open the authoritative Completed Architecture, then study [Genesis 1:1–2](STUDIES/0002-GENESIS-1-1-2.md). Use the [Study Template](STUDY-TEMPLATE.md) to identify one explicit textual statement, one observation, one inference, and one unresolved question. Explain why those categories must not be collapsed. Review the result against the [Quality and Verification Standard](QUALITY-AND-VERIFICATION.md).
 
 A successful first exercise is not one that produces an impressive theory. It is one that demonstrates source fidelity, careful distinctions, transparent reasoning, and a faithful report.
 
