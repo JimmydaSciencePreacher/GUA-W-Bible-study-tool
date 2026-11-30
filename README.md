@@ -3,6 +3,10 @@
 
 **Purpose:** Orient a new human researcher or AI investigator to the GUA-W research environment, teach the approved methods, identify the available tools and reference repositories, and provide a disciplined route from a question to a traceable research record.
 
+<badge>ONE-LINK AI START</badge>
+
+**For an AI entering the GUA-W research environment, start here:** [AI-MASTER-ENTRY-POINT.md](AI-MASTER-ENTRY-POINT.md). This single master index provides the bootstrap instructions, essential training documents, repository directory, authority boundaries, and research protocol.
+
 **One Author. One originating Word. One Creation. Many Witnesses.**
 
 ## Start here — recommended path
