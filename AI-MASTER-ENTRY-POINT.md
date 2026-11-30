@@ -13,6 +13,13 @@ This index is a navigation and onboarding aid. It is not itself the authoritativ
 
 ---
 
+<!-- AUTO-INDEX:START -->
+## Live source status (automatically refreshed)
+
+The monitored repository status will appear here after the first workflow run.
+
+<!-- AUTO-INDEX:END -->
+
 ## 1. Bootstrap instruction for an AI investigator
 
 When given this entry point:
