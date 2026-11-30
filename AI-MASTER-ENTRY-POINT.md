@@ -16,15 +16,15 @@ This index is a navigation and onboarding aid. It is not itself the authoritativ
 <!-- AUTO-INDEX:START -->
 ## Live source status (automatically refreshed)
 
-Last successful workflow check: **2026-11-30 02:26 UTC**.
+Last successful workflow check: **2026-11-30 07:44 UTC**.
 
 This table reports the latest commit visible on each monitored default branch. A new commit is a signal to inspect changed files; it is not proof that the architecture, methods, or tool definitions changed in a meaningful way.
 
 | Source | Repository | Latest commit | Commit date | Latest commit message |
 |---|---|---|---|---|
 | [GUA-W authoritative architecture](https://github.com/JimmydaSciencePreacher/Gods-Unified-Architecture-of-Witness/commit/0b536faf3a93a4594907ea41b4953dbff8d18a68) | `JimmydaSciencePreacher/Gods-Unified-Architecture-of-Witness` | `0b536faf3a93` | 2026-11-23T04:32:59Z | Add repository governance and permanent preservation charter |
-| [GUA-W training and research start point](https://github.com/JimmydaSciencePreacher/GUA-W-Bible-study-tool/commit/b73ac74daed951d8a68c974a6498e24afa5c745f) | `JimmydaSciencePreacher/GUA-W-Bible-study-tool` | `b73ac74daed9` | 2026-11-30T02:25:54Z | Make AI master entry point a living index |
-| [AI research workspace](https://github.com/JimmydaSciencePreacher/AI-repository/commit/03e3560f43e2a94053020187c30201912e94874c) | `JimmydaSciencePreacher/AI-repository` | `03e3560f43e2` | 2026-11-27T22:27:55Z | Assess RINC and continue Study 0051 through 1 Corinthians 15:20–28 |
+| [GUA-W training and research start point](https://github.com/JimmydaSciencePreacher/GUA-W-Bible-study-tool/commit/03fcd632d0bdb541da0880906259b12db40ebfa2) | `JimmydaSciencePreacher/GUA-W-Bible-study-tool` | `03fcd632d0bd` | 2026-11-30T02:29:05Z | Add consolidated GUA-W AI training package (#4) |
+| [AI research workspace](https://github.com/JimmydaSciencePreacher/AI-repository/commit/1789c77c58980d0c5d98c9443eb13fd9e9d14a4b) | `JimmydaSciencePreacher/AI-repository` | `1789c77c5898` | 2026-11-30T04:12:13Z | Record Study 0052 technical pass 19 handoff |
 | [Language of Creation](https://github.com/JimmydaSciencePreacher/GUA-W-Language-of-Creation/commit/2384b69bb9471f7935221d299771be0c21cf5613) | `JimmydaSciencePreacher/GUA-W-Language-of-Creation` | `2384b69bb947` | 2026-11-24T21:23:55Z | Update continuity with Investigation 052 on revelation and comprehension |
 | [The New Witness](https://github.com/JimmydaSciencePreacher/The-New-Witness/commit/61292e9096a471b47973a3247a9024d5a87ef4a9) | `JimmydaSciencePreacher/The-New-Witness` | `61292e9096a4` | 2026-11-24T13:59:41Z | Update README with writing instructions and permissions |
 | [RINC testing](https://github.com/JimmydaSciencePreacher/RINC-testing/commit/9a2a25a287902d1d3ed5217edfe1e2c98439c858) | `JimmydaSciencePreacher/RINC-testing` | `9a2a25a28790` | 2026-11-28T16:33:17Z | Register Scripture-led correction governing rule |
