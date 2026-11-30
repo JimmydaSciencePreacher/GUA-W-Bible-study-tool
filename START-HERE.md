@@ -28,7 +28,7 @@ Read [TRIPLE-CONSTRAINT-LAW.md](TRIPLE-CONSTRAINT-LAW.md). A claim proposed for 
 Use the [Tool and Repository Directory](TOOL-AND-REPOSITORY-DIRECTORY.md). Do not write to a source repository whose governance is read-only.
 
 ### 6. Complete a small exercise
-Read [STUDIES/0002-GENESIS-1-1-2.md](STUDIES/0002-GENESIS-1-1-2.md). Then use [STUDY-TEMPLATE.md](STUDY-TEMPLATE.md) to record:
+Retrieve Genesis 1:1–2 from the [Complete KJV Bible repository](https://github.com/JimmydaSciencePreacher/Complete-KJV-Bible-). Read the passage and its immediate context. Then use [STUDY-TEMPLATE.md](STUDY-TEMPLATE.md) to record:
 - one statement explicitly made by the KJV text;
 - one direct textual observation;
 - one inference, clearly marked as inference;
