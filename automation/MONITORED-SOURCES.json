@@ -1,0 +1,62 @@
+{
+  "tracked_repositories": [
+    {
+      "name": "GUA-W authoritative architecture",
+      "repository": "JimmydaSciencePreacher/Gods-Unified-Architecture-of-Witness",
+      "branch": "main",
+      "role": "Canonical architecture, definitions, governing principles; AI read-only"
+    },
+    {
+      "name": "GUA-W training and research start point",
+      "repository": "JimmydaSciencePreacher/GUA-W-Bible-study-tool",
+      "branch": "main",
+      "role": "Training methods, tools directory, prompts, templates, master index"
+    },
+    {
+      "name": "AI research workspace",
+      "repository": "JimmydaSciencePreacher/AI-repository",
+      "branch": "main",
+      "role": "AI study workspace and verse-level Four-Question records"
+    },
+    {
+      "name": "Language of Creation",
+      "repository": "JimmydaSciencePreacher/GUA-W-Language-of-Creation",
+      "branch": "main",
+      "role": "Scientific investigation and shared Creation vocabulary"
+    },
+    {
+      "name": "The New Witness",
+      "repository": "JimmydaSciencePreacher/The-New-Witness",
+      "branch": "main",
+      "role": "Independent investigative Garden and cross-disciplinary witness records"
+    },
+    {
+      "name": "RINC testing",
+      "repository": "JimmydaSciencePreacher/RINC-testing",
+      "branch": "main",
+      "role": "AI research behavior and repeatability testing"
+    },
+    {
+      "name": "Complete KJV Bible",
+      "repository": "JimmydaSciencePreacher/Complete-KJV-Bible-",
+      "branch": "main",
+      "role": "KJV Scripture text source library"
+    }
+  ],
+  "tracked_training_files": [
+    "AI-MASTER-ENTRY-POINT.md",
+    "README.md",
+    "START-HERE.md",
+    "GUA-W-FOUNDATION.md",
+    "AI-OPERATING-CONTRACT.md",
+    "RESEARCH-METHOD.md",
+    "TOOL-AND-REPOSITORY-DIRECTORY.md",
+    "FOUR-QUESTION-STUDY-METHOD.md",
+    "TRIPLE-CONSTRAINT-LAW.md",
+    "QUALITY-AND-VERIFICATION.md",
+    "STUDY-TEMPLATE.md",
+    "PROMPT-LIBRARY.md",
+    "CONTINUITY-AND-HANDOFF.md",
+    "REPOSITORY-MAP.md"
+  ]
+}
