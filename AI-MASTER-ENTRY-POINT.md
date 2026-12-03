@@ -16,19 +16,19 @@ This index is a navigation and onboarding aid. It is not itself the authoritativ
 <!-- AUTO-INDEX:START -->
 ## Live source status (automatically refreshed)
 
-Last successful workflow check: **2026-12-02 08:33 UTC**.
+Last successful workflow check: **2026-12-03 08:39 UTC**.
 
 This table reports the latest commit visible on each monitored default branch. A new commit is a signal to inspect changed files; it is not proof that the architecture, methods, or tool definitions changed in a meaningful way.
 
 | Source | Repository | Latest commit | Commit date | Latest commit message |
 |---|---|---|---|---|
 | [GUA-W authoritative architecture](https://github.com/JimmydaSciencePreacher/Gods-Unified-Architecture-of-Witness/commit/0b536faf3a93a4594907ea41b4953dbff8d18a68) | `JimmydaSciencePreacher/Gods-Unified-Architecture-of-Witness` | `0b536faf3a93` | 2026-11-23T04:32:59Z | Add repository governance and permanent preservation charter |
-| [GUA-W training and research start point](https://github.com/JimmydaSciencePreacher/GUA-W-Bible-study-tool/commit/7b7f4ed5990149fe8c4d401a91d9800feee13c20) | `JimmydaSciencePreacher/GUA-W-Bible-study-tool` | `7b7f4ed59901` | 2026-12-01T08:32:55Z | Refresh live GUA-W source index |
+| [GUA-W training and research start point](https://github.com/JimmydaSciencePreacher/GUA-W-Bible-study-tool/commit/25847b7d5a3b57f358d97fbfd6f50d96314c5d14) | `JimmydaSciencePreacher/GUA-W-Bible-study-tool` | `25847b7d5a3b` | 2026-12-02T08:33:12Z | Refresh live GUA-W source index |
 | [AI research workspace](https://github.com/JimmydaSciencePreacher/AI-repository/commit/c2aa7ef9c48ff3d7d1a09e0bd00f6b379c4bb5b3) | `JimmydaSciencePreacher/AI-repository` | `c2aa7ef9c48f` | 2026-11-30T18:50:56Z | Add Study 0053 handoff for technical passes 4-5 |
 | [Language of Creation](https://github.com/JimmydaSciencePreacher/GUA-W-Language-of-Creation/commit/c16cf29d6e4402313b96fee2cd91e6bbaa0ff39c) | `JimmydaSciencePreacher/GUA-W-Language-of-Creation` | `c16cf29d6e44` | 2026-12-01T14:48:29Z | Record Investigation 054 and preserve established Creation Language |
 | [The New Witness](https://github.com/JimmydaSciencePreacher/The-New-Witness/commit/61292e9096a471b47973a3247a9024d5a87ef4a9) | `JimmydaSciencePreacher/The-New-Witness` | `61292e9096a4` | 2026-11-24T13:59:41Z | Update README with writing instructions and permissions |
 | [RINC testing](https://github.com/JimmydaSciencePreacher/RINC-testing/commit/9a2a25a287902d1d3ed5217edfe1e2c98439c858) | `JimmydaSciencePreacher/RINC-testing` | `9a2a25a28790` | 2026-11-28T16:33:17Z | Register Scripture-led correction governing rule |
-| [Complete KJV Bible](https://github.com/JimmydaSciencePreacher/Complete-KJV-Bible-/commit/57ae8b710abad7b93f0c8cc5b27d2636a85f32ad) | `JimmydaSciencePreacher/Complete-KJV-Bible-` | `57ae8b710aba` | 2026-11-30T01:53:49Z | Add Joshua chapter 21 (KJV) |
+| Complete KJV Bible | `JimmydaSciencePreacher/Complete-KJV-Bible-` | CHECK REQUIRED | Unavailable | HTTPError: HTTP Error 404: Not Found |
 
 If a row says **CHECK REQUIRED** or **Unavailable**, verify access and the repository's default branch manually. Do not infer that the source is deleted or empty.
 
