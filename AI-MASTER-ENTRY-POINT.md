@@ -16,17 +16,17 @@ This index is a navigation and onboarding aid. It is not itself the authoritativ
 <!-- AUTO-INDEX:START -->
 ## Live source status (automatically refreshed)
 
-Last successful workflow check: **2026-12-10 08:03 UTC**.
+Last successful workflow check: **2026-12-11 23:23 UTC**.
 
 This table reports the latest commit visible on each monitored default branch. A new commit is a signal to inspect changed files; it is not proof that the architecture, methods, or tool definitions changed in a meaningful way.
 
 | Source | Repository | Latest commit | Commit date | Latest commit message |
 |---|---|---|---|---|
 | [GUA-W authoritative architecture](https://github.com/JimmydaSciencePreacher/Gods-Unified-Architecture-of-Witness/commit/0b536faf3a93a4594907ea41b4953dbff8d18a68) | `JimmydaSciencePreacher/Gods-Unified-Architecture-of-Witness` | `0b536faf3a93` | 2026-11-23T04:32:59Z | Add repository governance and permanent preservation charter |
-| [GUA-W training and research start point](https://github.com/JimmydaSciencePreacher/GUA-W-Bible-study-tool/commit/0f8e3f407595d465768d552ea19d9b436cf051d6) | `JimmydaSciencePreacher/GUA-W-Bible-study-tool` | `0f8e3f407595` | 2026-12-09T07:56:23Z | Refresh live GUA-W source index |
+| [GUA-W training and research start point](https://github.com/JimmydaSciencePreacher/GUA-W-Bible-study-tool/commit/9b42cd6d0b09207432e2d4251bccb03b03a7f7ca) | `JimmydaSciencePreacher/GUA-W-Bible-study-tool` | `9b42cd6d0b09` | 2026-12-10T08:03:22Z | Refresh live GUA-W source index |
 | [AI research workspace](https://github.com/JimmydaSciencePreacher/AI-repository/commit/57889ee257d19befccd2040d871619e4f915802f) | `JimmydaSciencePreacher/AI-repository` | `57889ee257d1` | 2026-12-09T04:56:44Z | Add Genesis 1–2 and mathematical witness connection to Study 0055 |
 | [Language of Creation](https://github.com/JimmydaSciencePreacher/GUA-W-Language-of-Creation/commit/90790c0924fd54bd0ff829b72e807783ebb9ad12) | `JimmydaSciencePreacher/GUA-W-Language-of-Creation` | `90790c0924fd` | 2026-12-06T23:55:29Z | Index Investigation 083 and propose 084 |
-| [The New Witness](https://github.com/JimmydaSciencePreacher/The-New-Witness/commit/3bc44d95e376c0ef606d4f46e830a973466b2360) | `JimmydaSciencePreacher/The-New-Witness` | `3bc44d95e376` | 2026-12-10T05:16:23Z | Add Scientific Investigation 020 on systems theory, feedback, and emergence |
+| [The New Witness](https://github.com/JimmydaSciencePreacher/The-New-Witness/commit/33e6c8fea146689ac59c3f4e094275e1fb526974) | `JimmydaSciencePreacher/The-New-Witness` | `33e6c8fea146` | 2026-12-11T01:33:16Z | Add Scientific Investigation 029: Flows, Fluxes, and Transport |
 | [RINC testing](https://github.com/JimmydaSciencePreacher/RINC-testing/commit/9a2a25a287902d1d3ed5217edfe1e2c98439c858) | `JimmydaSciencePreacher/RINC-testing` | `9a2a25a28790` | 2026-11-28T16:33:17Z | Register Scripture-led correction governing rule |
 | Complete KJV Bible | `JimmydaSciencePreacher/Complete-KJV-Bible-` | CHECK REQUIRED | Unavailable | HTTPError: HTTP Error 404: Not Found |
 
