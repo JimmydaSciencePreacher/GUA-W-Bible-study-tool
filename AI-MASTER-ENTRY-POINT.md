@@ -16,14 +16,14 @@ This index is a navigation and onboarding aid. It is not itself the authoritativ
 <!-- AUTO-INDEX:START -->
 ## Live source status (automatically refreshed)
 
-Last successful workflow check: **2026-12-29 14:57 UTC**.
+Last successful workflow check: **2026-12-30 14:14 UTC**.
 
 This table reports the latest commit visible on each monitored default branch. A new commit is a signal to inspect changed files; it is not proof that the architecture, methods, or tool definitions changed in a meaningful way.
 
 | Source | Repository | Latest commit | Commit date | Latest commit message |
 |---|---|---|---|---|
 | [GUA-W authoritative architecture](https://github.com/JimmydaSciencePreacher/Gods-Unified-Architecture-of-Witness/commit/0b536faf3a93a4594907ea41b4953dbff8d18a68) | `JimmydaSciencePreacher/Gods-Unified-Architecture-of-Witness` | `0b536faf3a93` | 2026-11-23T04:32:59Z | Add repository governance and permanent preservation charter |
-| [GUA-W training and research start point](https://github.com/JimmydaSciencePreacher/GUA-W-Bible-study-tool/commit/3f78d9a315181dca871e0d83c18ababa81e60f3b) | `JimmydaSciencePreacher/GUA-W-Bible-study-tool` | `3f78d9a31518` | 2026-12-28T16:30:07Z | Refresh live GUA-W source index |
+| [GUA-W training and research start point](https://github.com/JimmydaSciencePreacher/GUA-W-Bible-study-tool/commit/ee3601a3bb438db8d4c2e0267cc97b804d40545f) | `JimmydaSciencePreacher/GUA-W-Bible-study-tool` | `ee3601a3bb43` | 2026-12-29T14:57:26Z | Refresh live GUA-W source index |
 | [AI research workspace](https://github.com/JimmydaSciencePreacher/AI-repository/commit/57889ee257d19befccd2040d871619e4f915802f) | `JimmydaSciencePreacher/AI-repository` | `57889ee257d1` | 2026-12-09T04:56:44Z | Add Genesis 1–2 and mathematical witness connection to Study 0055 |
 | [Language of Creation](https://github.com/JimmydaSciencePreacher/GUA-W-Language-of-Creation/commit/e1653f04aebb0b5b68b0d2f887ce89266e2124b8) | `JimmydaSciencePreacher/GUA-W-Language-of-Creation` | `e1653f04aebb` | 2026-12-12T19:03:00Z | Record continuity and next step for Investigation 084 |
 | [The New Witness](https://github.com/JimmydaSciencePreacher/The-New-Witness/commit/76d5bc56ee93a933f24432029ea7c4b55548a45d) | `JimmydaSciencePreacher/The-New-Witness` | `76d5bc56ee93` | 2026-12-12T23:37:57Z | Index RH investigation 25 |
